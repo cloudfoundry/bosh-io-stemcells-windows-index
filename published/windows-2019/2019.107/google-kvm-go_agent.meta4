@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metalink xmlns="urn:ietf:params:xml:ns:metalink">
+  <file name="light-bosh-stemcell-2019.107-google-kvm-windows2019-go_agent.tgz">
+    <hash type="md5">a85c6deba4aa89228cfd824cc37239ae</hash>
+    <hash type="sha-1">e1802b06aa4032a50e08e1d7708e485f4b05d477</hash>
+    <hash type="sha-256">6a9145e87a0d126d7721543afc9015ab3c2b1c50751fde6f43000e672e87f817</hash>
+    <hash type="sha-512">6f8bc61790f9288f599778cdab5c319f7e13dd723a264be6757e4f51ecdc7a1190d08d66076d49049bee32079572055ca5db95276f6865e4ed91be7a9be604f9</hash>
+    <size>386</size>
+    <url>https://bosh-windows-stemcells-production.s3.amazonaws.com/2019/light-bosh-stemcell-2019.107-google-kvm-windows2019-go_agent.tgz</url>
+    <version>2019.107</version>
+  </file>
+  <generator>metalink.dpb587.github.io/0.0.0</generator>
+</metalink>
